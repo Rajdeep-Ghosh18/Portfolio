@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dev by Raj - Creative Web Developer Portfolio" />
+  <title>Dev by Raj</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="script.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Dev<span>by</span>Raj</div>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </header>
+  <section class="hero fade-in">
+  <a class="bg-img"><img src="andrew-kliatskyi-qmUKOInkOL8-unsplash.jpg"></a>
+  <div class="hero-content">
+    <h1 class="slide-up">Hey, I'm <span>Rajdeep</span></h1>
+    <h2 class="slide-up delay-1">I build websites that grow your business.</h2>
+    <p class="slide-up delay-2">Creative. Modern. Fast. Crafted with passion & precision.</p>
+    <a href="#contact" class="btn slide-up delay-3">Let’s Work Together</a>
+  </div>
+</section>
+
+
+  <section id="about" class="about section fade-in">
+    <h2 class="section-title">About Me</h2>
+    <p>I’m Raj, a creative web developer passionate about crafting modern, interactive, and user-focused websites. 
+      Every line of code I write blends functionality with aesthetics, creating experiences that leave an impression.</p>
+  </section>
+
+  <section id="skills" class="skills section fade-in">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Responsive Design</div>
+      <div class="skill">UI/UX</div>
+    </div>
+  </section>
+<section id="projects" style="background-color: #000; color: #fff; padding: 50px 0; text-align: center;">
+  <h2 style="font-size: 2em; margin-bottom: 30px;">My Projects</h2>
+  
+  <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 30px;">
+    
+    <a href="https://www.google.com" target="_blank" class="project-card">
+      <h3>Project One</h3>
+      <p>A cool web project I built using HTML, CSS, and JavaScript.</p>
+    </a>
+
+    <a href="https://www.google.com" target="_blank" class="project-card">
+      <h3>Project Two</h3>
+      <p>Another awesome project with a minimal black & white theme.</p>
+    </a>
+
+  </div>
+</section>
+
+<style>
+.project-card {
+  text-decoration: none;
+  color: #fff;
+  background: #111;
+  padding: 20px;
+  width: 250px;
+  border-radius: 15px;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(255,255,255,0.1);
+  position: relative;
+  z-index: 10;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+</style>
+
+
+<script>
+  // Hover animation effect
+  document.querySelectorAll('#projects a').forEach(link => {
+    link.addEventListener('mouseover', () => {
+      link.style.transform = 'scale(1.05)';
+      link.style.boxShadow = '0 0 20px rgba(255,255,255,0.3)';
+    });
+    link.addEventListener('mouseout', () => {
+      link.style.transform = 'scale(1)';
+      link.style.boxShadow = '0 0 10px rgba(255,255,255,0.1)';
+    });
+  });
+</script>
+
+
+  <section id="services" class="services section fade-in">
+    <h2 class="section-title">Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Website Design</h3>
+        <p>Elegant and user-focused website layouts that reflect brand identity.</p>
+      </div>
+      <div class="service-card">
+        <h3>Web Development</h3>
+        <p>Fast, modern, and SEO-optimized websites built with precision.</p>
+      </div>
+      <div class="service-card">
+        <h3>Maintenance & Support</h3>
+        <p>Ensuring your website stays updated, secure, and performing perfectly.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact section fade-in">
+    <h2 class="section-title">Contact</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Dev by Raj. All rights reserved.</p>
+  </footer>
+</body>
+</html>
